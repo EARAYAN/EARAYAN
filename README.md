@@ -14,7 +14,7 @@
 
 I build small financial models in Python and turn messy data into dashboards people can use.
 
-**Right now:** second-year student in the integrated preparatory cycle at ENCG , looking for a finance internship in Casablanca for January or summer 2027.
+**Right now:** second-year student in the integrated preparatory cycle at ENCG El Jadida, looking for a finance internship in Casablanca for January or summer 2027.
 
 ---
 
@@ -117,7 +117,7 @@ Finance, accounting, quantitative methods and business law at **ENCG El Jadida**
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EARAYAN/EARAYAN/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://github-readme-stats-tan-nu-88.vercel.app" width="100%">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/EARAYAN/EARAYAN/output/github-snake-dark.svg" width="100%">
 </picture>
 
 </div>
