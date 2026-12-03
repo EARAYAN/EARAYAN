@@ -117,7 +117,7 @@ Finance, accounting, quantitative methods and business law at **ENCG El Jadida**
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EARAYAN/EARAYAN/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/EARAYAN/EARAYAN/output/github-snake-dark.svg" width="100%">
+  <img alt="Contribution snake" src="workflows\snake.yml" width="100%">
 </picture>
 
 </div>
