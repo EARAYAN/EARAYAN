@@ -105,19 +105,19 @@ Finance, accounting, quantitative methods and business law at **ENCG El Jadida**
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=EARAYAN&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=334155&icon_color=B7791F&border_radius=12">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=EARAYAN&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=2DD4A7&text_color=C9D1D9&icon_color=F5B94A&border_radius=12" height="165">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-tan-nu-88.vercel.app/api?username=EARAYAN&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=334155&icon_color=B7791F&border_radius=12">
+  <img alt="GitHub stats" src="https://github-readme-stats-tan-nu-88.vercel.app/api?username=EARAYAN&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=2DD4A7&text_color=C9D1D9&icon_color=F5B94A&border_radius=12" height="165">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EARAYAN&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=334155&border_radius=12">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EARAYAN&layout=compact&hide_border=true&bg_color=0B0F14&title_color=2DD4A7&text_color=C9D1D9&border_radius=12" height="165">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-tan-nu-88.vercel.app/api/top-langs/?username=EARAYAN&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=334155&border_radius=12">
+  <img alt="Top languages" src="https://github-readme-stats-tan-nu-88.vercel.app/api/top-langs/?username=EARAYAN&layout=compact&hide_border=true&bg_color=0B0F14&title_color=2DD4A7&text_color=C9D1D9&border_radius=12" height="165">
 </picture>
 
 <br><br>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EARAYAN/EARAYAN/output/github-snake.svg">
-  <img alt="Contribution snake" src="workflows\snake.yml" width="100%">
+  <img alt="Contribution snake" src="https://github-readme-stats-tan-nu-88.vercel.app" width="100%">
 </picture>
 
 </div>
