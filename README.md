@@ -123,6 +123,6 @@ Finance, accounting, quantitative methods and business law at **ENCG El Jadida**
 
 [LinkedIn](https://www.linkedin.com/in/essabri-ali-rayan) · [alirayanessabri@gmail.com](mailto:alirayanessabri@gmail.com)
 
-<sub>Banner artwork by Eclipse84 on deviantArt.</sub>
+
 
 </div>
