@@ -14,7 +14,7 @@
 
 I build small financial models in Python and turn messy data into dashboards people can use.
 
-**Right now:** second-year student in the integrated preparatory cycle at ENCG El Jadida, looking for a finance internship in Casablanca for January or summer 2027.
+**Right now:** second-year student in the integrated preparatory cycle at ENCG , looking for a finance internship in Casablanca for January or summer 2027.
 
 ---
 
