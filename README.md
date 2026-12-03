@@ -14,7 +14,7 @@
 
 I build small financial models in Python and turn messy data into dashboards people can use.
 
-**Right now:** second-year student in the integrated preparatory cycle at ENCG El Jadida, looking for a finance internship in Casablanca for January or summer 2027.
+**Right now:** second-year student in the integrated preparatory cycle at ENCG  looking for a finance internship in Casablanca for January or summer 2027.
 
 ---
 
@@ -94,7 +94,7 @@ A Monte Carlo and walk-forward backtesting engine for gold, built to compare how
 
 ## Studying
 
-Finance, accounting, quantitative methods and business law at **ENCG El Jadida**. Main interests: financial modeling, valuation, risk management.
+Finance, accounting, quantitative methods and business law at **ENCG**. Main interests: financial modeling, valuation, risk management.
 
 **Languages:** Arabic (native) · French (B2) · English (C1) · German (A2)
 
